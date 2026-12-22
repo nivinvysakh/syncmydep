@@ -34,7 +34,7 @@
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^26.6.4",
-    "@vercel/ncc": "^0.38.3",
+    "@vercel/ncc": "^0.45.1",
     "eslint": "^10.17.0",
     "jest": "^30.5.2",
     "jest-util": "^30.4.1",
